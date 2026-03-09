@@ -1,0 +1,165 @@
+"use client";
+
+import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
+import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
+import BlogCardOne from "@/components/sections/blog/BlogCardOne";
+import SocialProofOne from "@/components/sections/socialProof/SocialProofOne";
+import ContactCTA from "@/components/sections/contact/ContactCTA";
+import FooterCard from "@/components/sections/footer/FooterCard";
+import Link from "next/link";
+import { Mail, Twitter, Linkedin, Youtube } from "lucide-react";
+
+export default function BlogPage() {
+  return (
+    <ThemeProvider
+      defaultButtonVariant="text-stagger"
+      defaultTextAnimation="background-highlight"
+      borderRadius="soft"
+      contentWidth="small"
+      sizing="largeSizeMediumTitles"
+      background="grid"
+      cardStyle="glass-depth"
+      primaryButtonStyle="radial-glow"
+      secondaryButtonStyle="layered"
+      headingFontWeight="semibold"
+    >
+      <div id="nav" data-section="nav">
+        <NavbarLayoutFloatingInline
+          brandName="AIEarnings"
+          navItems={[
+            { name: "AI Tools", id: "/" },
+            { name: "Earning Methods", id: "/earning-methods" },
+            { name: "Blog", id: "/blog" },
+            { name: "Resources", id: "/" },
+          ]}
+          button={{
+            text: "Subscribe",
+            href: "#newsletter",
+          }}
+          animateOnLoad={true}
+        />
+      </div>
+
+      <div id="featured-articles" data-section="featured-articles" className="py-16 md:py-20 bg-background-accent/5">
+        <BlogCardOne
+          title="Latest Articles"
+          description="Stay updated with the newest AI tools, earning strategies, and tech tutorials"
+          tag="Blog"
+          blogs={[
+            {
+              id: "1",
+              category: "AI Tools",
+              title: "Top 10 AI Tools for Content Creators in 2025",
+              excerpt: "Discover the most powerful AI tools that content creators are using to automate workflows and boost productivity",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/content-creator-using-advanced-ai-tools--1773033449142-4c01b58c.png",
+              imageAlt: "Content creator using AI tools",
+              authorName: "Sarah Johnson",
+              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/professional-headshot-of-a-confident-wom-1773033448294-255d30cf.png",
+              date: "15 Jan 2025",
+            },
+            {
+              id: "2",
+              category: "Earning Methods",
+              title: "How to Make $500/Month with AI Freelancing",
+              excerpt: "Learn proven strategies to earn money online by offering AI-powered services to clients worldwide",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/successful-freelancer-working-on-laptop--1773033450070-f2ebb6de.png",
+              imageAlt: "Freelancer earning money online",
+              authorName: "Michael Chen",
+              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/professional-headshot-of-a-man-in-tech-i-1773033449890-59aa529f.png",
+              date: "12 Jan 2025",
+            },
+            {
+              id: "3",
+              category: "Tech Tutorials",
+              title: "AI Image Generation: A Beginner's Guide",
+              excerpt: "Complete walkthrough for creating professional images with AI tools like Midjourney and DALL-E",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/showcase-of-ai-generated-artwork-and-ima-1773033450204-11a6de1f.png",
+              imageAlt: "AI generated artwork showcase",
+              authorName: "Emily Rodriguez",
+              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/professional-headshot-of-a-creative-woma-1773033448602-1823b936.png",
+              date: "10 Jan 2025",
+            },
+            {
+              id: "4",
+              category: "Online Earning",
+              title: "Monetize Your Skills: 7 Passive Income Ideas",
+              excerpt: "Explore legitimate passive income opportunities using AI tools and digital products",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/passive-income-strategy-visualization-wi-1773033451727-7745b5d6.png",
+              imageAlt: "Passive income strategy visualization",
+              authorName: "David Park",
+              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/professional-headshot-of-an-accomplished-1773033448187-58658035.png",
+              date: "08 Jan 2025",
+            },
+            {
+              id: "5",
+              category: "Mobile Apps",
+              title: "Best AI Apps for iOS & Android 2025",
+              excerpt: "Essential AI-powered mobile applications that boost productivity and help you earn money on the go",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/multiple-smartphones-and-tablets-display-1773033448786-b2ec78d5.png",
+              imageAlt: "Mobile devices with AI apps",
+              authorName: "Lisa Wong",
+              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/professional-headshot-of-a-confident-asi-1773033448064-dca6e512.png",
+              date: "05 Jan 2025",
+            },
+            {
+              id: "6",
+              category: "Resources",
+              title: "Free AI Tools & Resources Compilation",
+              excerpt: "Comprehensive list of free and affordable AI tools you can start using today without credit card",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/organized-collection-of-free-ai-tools-an-1773033449229-7010c43d.png",
+              imageAlt: "Free AI tools collection",
+              authorName: "James Martinez",
+              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/professional-headshot-of-a-man-with-frie-1773033448315-1b5c716b.png",
+              date: "02 Jan 2025",
+            },
+          ]}
+          animationType="slide-up"
+          textboxLayout="default"
+          useInvertedBackground={true}
+          carouselMode="buttons"
+        />
+      </div>
+
+      <div id="blog-social-proof" data-section="blog-social-proof" className="py-16 md:py-20">
+        <SocialProofOne
+          title="Featured On"
+          description="Our content is trusted and shared across leading tech and business platforms"
+          tag="Media Coverage"
+          names={["TechCrunch", "Product Hunt", "Forbes", "Hacker News", "AI News Daily", "Indie Hackers", "Dev.to", "Medium"]}
+          textboxLayout="default"
+          useInvertedBackground={true}
+          speed={40}
+          showCard={true}
+        />
+      </div>
+
+      <div id="blog-cta" data-section="blog-cta" className="py-16 md:py-20">
+        <ContactCTA
+          tag="Stay Connected"
+          tagIcon={Mail}
+          title="Never Miss an Update"
+          description="Subscribe to our newsletter and get the latest AI tools, earning strategies, and exclusive tips delivered to your inbox every week."
+          buttons={[
+            { text: "Subscribe to Newsletter", href: "#newsletter" },
+            { text: "Read Archive", href: "/" },
+          ]}
+          background={{ variant: "plain" }}
+          useInvertedBackground={false}
+        />
+      </div>
+
+      <div id="footer" data-section="footer">
+        <FooterCard
+          logoText="AIEarnings"
+          copyrightText="© 2025 AIEarnings.com | Discover AI Tools & Online Earning Methods"
+          socialLinks={[
+            { icon: Twitter, href: "https://twitter.com/aiearnings", ariaLabel: "Follow us on Twitter" },
+            { icon: Linkedin, href: "https://linkedin.com/company/aiearnings", ariaLabel: "Connect on LinkedIn" },
+            { icon: Youtube, href: "https://youtube.com/@aiearnings", ariaLabel: "Subscribe on YouTube" },
+            { icon: Mail, href: "mailto:hello@aiearnings.com", ariaLabel: "Email us" },
+          ]}
+        />
+      </div>
+    </ThemeProvider>
+  );
+}
