@@ -37,17 +37,17 @@ export default function HomePage() {
   const heroSlides = [
     {
       imageSrc:
-        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/modern-ai-workspace-with-multiple-monito-1773033448515-a21894a9.png",
+        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/modern-ai-workspace-with-multiple-monito-1773033448515-a21894a9.png?_wi=1",
       imageAlt: "Modern AI workspace with productivity dashboards",
     },
     {
       imageSrc:
-        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/comprehensive-online-earning-dashboard-w-1773033449035-5c727fec.png",
+        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/comprehensive-online-earning-dashboard-w-1773033449035-5c727fec.png?_wi=1",
       imageAlt: "Online earning dashboard with growth charts",
     },
     {
       imageSrc:
-        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/futuristic-technology-innovation-scene-w-1773033448846-8c0ce776.png",
+        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/futuristic-technology-innovation-scene-w-1773033448846-8c0ce776.png?_wi=1",
       imageAlt: "Futuristic technology and AI innovation",
     },
   ];
@@ -99,7 +99,7 @@ export default function HomePage() {
       excerpt:
         "Discover the most powerful AI tools that content creators are using to automate workflows and boost productivity",
       imageSrc:
-        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/content-creator-using-advanced-ai-tools--1773033449142-4c01b58c.png",
+        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/content-creator-using-advanced-ai-tools--1773033449142-4c01b58c.png?_wi=1",
       imageAlt: "Content creator using AI tools",
       authorName: "Sarah Johnson",
       authorAvatar:
@@ -113,7 +113,7 @@ export default function HomePage() {
       excerpt:
         "Learn proven strategies to earn money online by offering AI-powered services to clients worldwide",
       imageSrc:
-        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/successful-freelancer-working-on-laptop--1773033450070-f2ebb6de.png",
+        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/successful-freelancer-working-on-laptop--1773033450070-f2ebb6de.png?_wi=1",
       imageAlt: "Freelancer earning money online",
       authorName: "Michael Chen",
       authorAvatar:
@@ -127,7 +127,7 @@ export default function HomePage() {
       excerpt:
         "Complete walkthrough for creating professional images with AI tools like Midjourney and DALL-E",
       imageSrc:
-        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/showcase-of-ai-generated-artwork-and-ima-1773033450204-11a6de1f.png",
+        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/showcase-of-ai-generated-artwork-and-ima-1773033450204-11a6de1f.png?_wi=1",
       imageAlt: "AI generated artwork showcase",
       authorName: "Emily Rodriguez",
       authorAvatar:
@@ -141,7 +141,7 @@ export default function HomePage() {
       excerpt:
         "Explore legitimate passive income opportunities using AI tools and digital products",
       imageSrc:
-        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/passive-income-strategy-visualization-wi-1773033451727-7745b5d6.png",
+        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/passive-income-strategy-visualization-wi-1773033451727-7745b5d6.png?_wi=1",
       imageAlt: "Passive income strategy visualization",
       authorName: "David Park",
       authorAvatar:
@@ -155,7 +155,7 @@ export default function HomePage() {
       excerpt:
         "Essential AI-powered mobile applications that boost productivity and help you earn money on the go",
       imageSrc:
-        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/multiple-smartphones-and-tablets-display-1773033448786-b2ec78d5.png",
+        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/multiple-smartphones-and-tablets-display-1773033448786-b2ec78d5.png?_wi=1",
       imageAlt: "Mobile devices with AI apps",
       authorName: "Lisa Wong",
       authorAvatar:
@@ -169,7 +169,7 @@ export default function HomePage() {
       excerpt:
         "Comprehensive list of free and affordable AI tools you can start using today without credit card",
       imageSrc:
-        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/organized-collection-of-free-ai-tools-an-1773033449229-7010c43d.png",
+        "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Ah6y47BoNsGs1NgL9bO49giPrM/organized-collection-of-free-ai-tools-an-1773033449229-7010c43d.png?_wi=1",
       imageAlt: "Free AI tools collection",
       authorName: "James Martinez",
       authorAvatar:
